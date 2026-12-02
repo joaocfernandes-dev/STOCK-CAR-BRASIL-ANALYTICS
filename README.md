@@ -253,6 +253,7 @@ Entre as melhorias planejadas estão:
 Estudante de Engenharia de Dados e Machine Learning.
 
 GitHub: https://github.com/joaocfernandes-dev
+GitHub: https://github.com/GabrielBraga-ux
 
 Repositório: https://github.com/joaocfernandes-dev/STOCK-CAR-BRASIL-ANALYTICS
 
