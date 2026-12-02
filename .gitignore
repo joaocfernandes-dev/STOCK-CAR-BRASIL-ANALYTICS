@@ -1,0 +1,34 @@
+@'
+# Ambiente virtual
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Segredos e variáveis locais
+.env
+.env.*
+
+# Logs
+logs/*.log
+
+# Dados brutos temporários
+data/bronze/*
+
+# Preservar dados tratados e indicadores
+data/silver/*
+!data/silver/.gitkeep
+!data/silver/*.csv
+
+data/gold/*
+!data/gold/.gitkeep
+!data/gold/*.csv
+
+# Sistema operacional e editor
+.DS_Store
+Thumbs.db
+.vscode/
+'@ | Set-Content .gitignore -Encoding utf8
