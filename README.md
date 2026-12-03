@@ -246,14 +246,17 @@ Entre as melhorias planejadas estão:
 - Automatização da atualização dos dados.
 - Expansão das análises comparativas entre pilotos e equipes.
 
-## 👨‍💻 Autor
+## 👨‍💻 Autores
 
 **João Pedro Fernandes**
+**Gabriel Braga**
+**Pablo Gondim Cardoso Albino**
 
-Estudante de Engenharia de Dados e Machine Learning.
+Estudantes de Engenharia de Dados e Machine Learning.
 
 GitHub: https://github.com/joaocfernandes-dev
 GitHub: https://github.com/GabrielBraga-ux
+GitHub: https://github.com/pablitocardoso
 
 Repositório: https://github.com/joaocfernandes-dev/STOCK-CAR-BRASIL-ANALYTICS
 
