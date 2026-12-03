@@ -251,6 +251,7 @@ Entre as melhorias planejadas estão:
 **João Pedro Fernandes**
 **Gabriel Braga**
 **Pablo Gondim Cardoso Albino**
+**Thiago Raniery**
 
 Estudantes de Engenharia de Dados e Machine Learning.
 
